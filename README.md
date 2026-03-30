@@ -24,9 +24,9 @@ This is a **regression problem**, where the target variable is a continuous rati
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tools and Libraries used
 
-- Python 🐍  
+- Python  
 - Pandas & NumPy  
 - Scikit-learn  
 - Matplotlib  
@@ -109,11 +109,10 @@ Models were evaluated using:
 ---
 
 ## 📁 Project Structure
-project/
-│
-├── notebook/ # Jupyter Notebook (full analysis)
-├── data/ # Dataset (if included)
-├── report/ # Coursework report (PDF)
+
+- notebook-- Jupyter Notebook 
+- data -- Dataset 
+- report -- report 
 
 ---
 
